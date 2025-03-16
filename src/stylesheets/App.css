@@ -1,0 +1,13 @@
+.card-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  .card {
+    border: 1px solid lightgray;
+    width: 200px;
+    height: 122px;
+    padding: 10px;
+  }
+}
